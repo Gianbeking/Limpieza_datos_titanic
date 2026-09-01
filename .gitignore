@@ -1,0 +1,10 @@
+# Cachés de Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Sistema operativo / editor
+.DS_Store
+.vscode/
